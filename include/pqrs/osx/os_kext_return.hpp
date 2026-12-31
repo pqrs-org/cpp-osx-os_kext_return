@@ -14,7 +14,8 @@ namespace pqrs::osx {
 
 class os_kext_return final {
 public:
-  os_kext_return(OSReturn r) noexcept : return_(r) {
+  os_kext_return(OSReturn r) noexcept
+      : return_(r) {
   }
 
   [[nodiscard]] OSReturn get() const noexcept {
